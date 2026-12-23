@@ -11,7 +11,8 @@ python-multipart
 torch
 pyyaml
 trafilatura
-open-webui>=0.13.3  # lower bound, same reason
+# Open WebUI runs in its own virtualenv (openwebui_app.py): its cryptography
+# pin conflicts with oracleagentmemory.
 lxml_html_clean
 langchain
 gitingest
